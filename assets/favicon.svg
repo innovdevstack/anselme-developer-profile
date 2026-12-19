@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="AH developer profile monogram">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2140"/>
+      <stop offset="1" stop-color="#071326"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#35d9ff" stop-opacity=".96"/>
+      <stop offset=".52" stop-color="#477fff" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#875dff" stop-opacity=".96"/>
+    </linearGradient>
+    <linearGradient id="monogram" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8cecff"/>
+      <stop offset=".54" stop-color="#dcefff"/>
+      <stop offset="1" stop-color="#b6a6ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(112 98) rotate(45) scale(330)">
+      <stop stop-color="#00bce9" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#00bce9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="124" fill="url(#base)"/>
+  <rect width="512" height="512" rx="124" fill="url(#glow)"/>
+  <rect x="12" y="12" width="488" height="488" rx="114" fill="none" stroke="url(#edge)" stroke-width="10"/>
+  <text x="256" y="278" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="218" font-weight="750" letter-spacing="-15" fill="url(#monogram)">AH</text>
+  <rect x="180" y="410" width="152" height="8" rx="4" fill="url(#edge)"/>
+</svg>
