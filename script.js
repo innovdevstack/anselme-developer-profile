@@ -6,7 +6,7 @@
   const feedback = document.querySelector('.copy-feedback');
   const email = 'ahounsounon@gmail.com';
   const storageKey = 'anselme-profile-theme';
-  const systemTheme = window.matchMedia('(prefers-color-scheme: light)');
+  const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
 
   function getSavedTheme() {
     try {
