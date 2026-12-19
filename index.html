@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#07152b" />
+    <meta name="description" content="Anselme HOUNSOUNON — Full-Stack Web & Mobile Developer." />
+    <title>Anselme HOUNSOUNON | Developer Profile</title>
+    <link rel="preload" as="image" href="assets/profile.png" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <article class="profile-card" aria-labelledby="profile-name">
+        <div class="portrait-column">
+          <div class="portrait-frame">
+            <img class="portrait" src="assets/profile.png" alt="Portrait of Anselme HOUNSOUNON" />
+          </div>
+        </div>
+
+        <section class="profile-content" aria-label="Developer profile details">
+          <header class="topbar">
+            <div class="profile-label">
+              <span class="code-icon" aria-hidden="true">
+                <svg viewBox="0 0 40 32"><path d="m13 7-9 9 9 9M27 7l9 9-9 9M23 4l-6 24" /></svg>
+              </span>
+              <span>Developer Profile</span>
+            </div>
+            <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+              <svg class="sun-icon" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5.2"/><path d="M16 2.5v4M16 25.5v4M2.5 16h4m19 0h4M6.45 6.45l2.83 2.83m13.44 13.44 2.83 2.83m0-19.1-2.83 2.83M9.28 22.72l-2.83 2.83"/></svg>
+              <span class="toggle-track"><span class="toggle-thumb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.3 15.1A8.2 8.2 0 0 1 8.9 4.7a8.5 8.5 0 1 0 10.4 10.4Z"/></svg></span></span>
+            </button>
+          </header>
+
+          <div class="identity">
+            <h1 id="profile-name">Anselme <span>HOUNSOUNON</span></h1>
+            <p class="role">Full-Stack Web &amp; Mobile Developer</p>
+            <p class="description">Building scalable applications and<br class="desktop-break" /> intelligent digital solutions.</p>
+          </div>
+
+          <section class="skills-section" aria-labelledby="skills-heading">
+            <h2 id="skills-heading"><svg class="stack-icon" viewBox="0 0 40 40" aria-hidden="true"><path d="m20 3 16 8-16 8L4 11l16-8Zm-16 16 16 8 16-8M4 27l16 8 16-8"/></svg>Technical Skills</h2>
+            <ul class="skills-list">
+              <li class="skill"><span class="js-mark" aria-hidden="true">JS</span><span>JavaScript</span></li>
+              <li class="skill"><span class="python-mark" aria-hidden="true"><svg viewBox="0 0 44 44"><path class="py-blue" d="M21.9 3.5c-9.1 0-8.6 4-8.6 4v5.2h8.8v1.6H9.8s-5.8-.7-5.8 8.4 5.1 8.8 5.1 8.8h3v-4.4s-.2-5.2 5.1-5.2h8.7s4.9.1 4.9-4.7V8.1s.7-4.6-8.9-4.6Zm-4.8 3.2a1.7 1.7 0 1 1 0 3.4 1.7 1.7 0 0 1 0-3.4Z"/><path class="py-yellow" d="M22.1 40.5c9.1 0 8.6-4 8.6-4v-5.2h-8.8v-1.6h12.3s5.8.7 5.8-8.4-5.1-8.8-5.1-8.8h-3v4.4s.2 5.2-5.1 5.2h-8.7s-4.9-.1-4.9 4.7v9.1s-.7 4.6 8.9 4.6Zm4.8-3.2a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.4Z"/></svg></span><span>Python</span></li>
+              <li class="skill"><span class="node-mark" aria-hidden="true"><svg viewBox="0 0 44 44"><path d="m22 3 17 9.5v19L22 41 5 31.5v-19L22 3Z"/><path d="M17 17h10v12H17zM27 19h4M27 25h4"/></svg></span><span>Node.js</span></li>
+            </ul>
+          </section>
+
+          <footer class="contact-row">
+            <a class="email-address" href="mailto:ahounsounon@gmail.com">
+              <svg viewBox="0 0 40 32" aria-hidden="true"><rect x="2.5" y="4" width="35" height="24" rx="2.5"/><path d="m4 7 16 12L36 7"/></svg>
+              <span>ahounsounon@gmail.com</span>
+            </a>
+            <button class="copy-button" type="button">
+              <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="10" y="3" width="17" height="21" rx="2"/><path d="M6 9H5a2 2 0 0 0-2 2v17h17a2 2 0 0 0 2-2v-1"/></svg>
+              <span class="copy-label">Copy Email</span>
+            </button>
+          </footer>
+          <p class="copy-feedback" role="status" aria-live="polite" hidden></p>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>
